@@ -3,13 +3,15 @@ In order to help new contributors get on board quickly, I have laid out each ess
 The following is a living Unity documentation source for solutions to most common problems of game engines: 
 
 **Getting Started**
-01. Download and install the latest version Unity from the following link: https://store.unity.com/download
-02. Click on the Unity app to open Unity
-03. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
-04. Go to the layout tab in the top right and choose Tall
-05. Go to the Project window's menu and choose single column
-06. Go to the window tab on the top and choose Tile Palette window
-07. Arrange the work space to view the Tile Palette, Hierarchy, Game, Project, and Inspector windows
+01. Download and install the latest version Unity from the following link: https://store.unity.com/download-nuo
+02. Read and accept the Terms
+03. Click on the Unity Download button.
+04. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
+05. Go to the layout tab in the top right and choose Tall
+06. Go to the Project window's menu and choose single column
+07. Go to the window tab on the top and choose 2D then Tile Palette
+08. Arrange the work space to view the Tile Palette, Hierarchy, Game, Project, and Inspector windows
+![Unity Sample Layout](![](file:///C:/Users/ihsan/Desktop/Repo/Games/General/Artwork/Screen%20Shots/Unity%20Sample%20Layout.PNG))
 
 **Import Assets**
 01. Import your artwork assets
