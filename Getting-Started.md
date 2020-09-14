@@ -5,13 +5,12 @@ The following is a living Unity documentation source for solutions to most commo
 **Getting Started**
 01. Download and install the latest version Unity from the following link: https://store.unity.com/download-nuo
 02. Read and accept the Terms
-03. Click on the Unity Download button.
+03. Click on the Unity Download button
 04. Choose a name, a 2D Template, and a location to save your project, all of which are available in the initial window
 05. Go to the layout tab in the top right and choose Tall
 06. Go to the Project window's menu and choose single column
 07. Go to the window tab on the top and choose 2D then Tile Palette
 08. Arrange the work space to view the Tile Palette, Hierarchy, Game, Project, and Inspector windows
-![Unity Sample Layout](![](file:///C:/Users/ihsan/Desktop/Repo/Games/General/Artwork/Screen%20Shots/Unity%20Sample%20Layout.PNG))
 
 **Import Assets**
 01. Import your artwork assets
