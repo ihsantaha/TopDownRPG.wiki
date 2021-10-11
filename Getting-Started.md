@@ -119,7 +119,7 @@ explanation to our code. This may be updated however.
    selected), then click on play and stop after all frames are run through to save the animation
 
 **Transition Between Animations**
-1. Create new animations accordingly be creating a new clip from the drop-down containing the first animation in the 
+1. Create new animations accordingly by creating a new clip from the drop-down containing the first animation in the 
    Animations window
 2. Select the sprite in the Player object and double click the controller name in the Controller property of the Animator 
    component to open the Animator window
