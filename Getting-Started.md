@@ -89,7 +89,7 @@ UPDATE (9/8/2020) : Use Orthographic View
  
 # Character Interaction
 **Setup**
-1. Slice all of your character's images as we did with for the tile palettes
+1. Slice all of your character's images as we did with the tile palettes
 2. Create an empty object in the hierarchy (shortcut = Ctrl + Shift + N)
 3. Rename it to Player and drag the first image of your idle sprite sheet into the player object
 4. Create a folder called Scripts in the Project window
